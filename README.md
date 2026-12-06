@@ -1,3 +1,15 @@
+> [!WARNING]
+> ## 🚧 本项目已全面升级为 [UniSIM](https://github.com/Epiphany311/UniSIM)
+>
+> **OriginSIM** 已停止维护，本仓库仅作历史归档留存，不再发布更新。最新版本、后续更新与问题反馈请前往 **UniSIM**：
+>
+> - 仓库：<https://github.com/Epiphany311/UniSIM>
+> - 最新下载：<https://github.com/Epiphany311/UniSIM/releases/latest>
+>
+> 本仓库 Release 顶部附带的安装包即为 **UniSIM v1.9.2**，安装后应用内检查更新会自动跳转到 UniSIM 仓库。
+
+---
+
 <div align="center">
 
 <img src="docs/brand-logo.png" width="96" alt="OriginSIM Logo">
