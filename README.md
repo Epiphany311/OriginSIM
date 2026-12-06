@@ -18,7 +18,7 @@
 
 **让系统卡片显示真正的流量余量和话费余额，而不只是已用量。**
 
-[![release](https://img.shields.io/github/v/release/Epiphany311/OriginSIM?color=7C5CFF&label=release)](https://github.com/Epiphany311/OriginSIM/releases/latest)
+[![release](https://img.shields.io/github/v/release/Epiphany311/UniSIM?color=7C5CFF&label=release)](https://github.com/Epiphany311/UniSIM/releases/latest)
 [![platform](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](#-支持范围)
 [![framework](https://img.shields.io/badge/LSPosed-required-8A2BE2)](#-安装)
 [![source](https://img.shields.io/badge/source-closed%20since%20v1.5.1-6E7781)](#-关于本项目)
@@ -48,7 +48,7 @@
 
 ## 🚀 安装
 
-1. 到 [Releases](https://github.com/Epiphany311/OriginSIM/releases/latest) 下载 `.apk` 直接安装（覆盖安装即可，无需整机软重启）
+1. 到 [Releases](https://github.com/Epiphany311/UniSIM/releases/latest) 下载 `.apk` 直接安装（覆盖安装即可，无需整机软重启）
 2. 在 LSPosed / Vector 启用模块，作用域勾选 **手机管家**
 3. 强制停止手机管家，让作用域生效
 4. 开启无障碍服务 `OriginSIM 余量读取`，打开运营商 App 进到余量查询页触发一次读取
@@ -120,7 +120,7 @@
 
 ## 💬 反馈
 
-- Bug 与功能建议：[Issues](https://github.com/Epiphany311/OriginSIM/issues)
+- Bug 与功能建议：[Issues](https://github.com/Epiphany311/UniSIM/issues)
 - 使用问题与更新通知：酷安（@椛见月）
 - 应用内留言板：可直接发帖，作者会看到
 
